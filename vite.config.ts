@@ -46,7 +46,7 @@ export default defineConfig(({ command }) => {
       atoms(),
       ensureBuildOutDir(),
       Sitemap({
-        hostname: 'https://hotel-milano-marib.vercel.app',
+        hostname: 'https://hotel-milano-marib-website.vercel.app',
         lastmod: getSitemapLastmod(),
         readable: true,
         generateRobotsTxt: true,
